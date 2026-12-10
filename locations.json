@@ -1,7 +1,33 @@
 {
   "agency": {
     "name": "Set-Apart Marketing",
-    "website": "https://set-apartmarketing.net/"
+    "website": "https://set-apartmarketing.net/",
+    "links": [
+      {
+        "label": "Set-Apart Marketing Client Hubs (Google Sites)",
+        "url": "https://sites.google.com/view/setapartmarketinghubs"
+      },
+      {
+        "label": "Set-Apart Marketing Client Hubs (Blogger post)",
+        "url": "https://setapartmarketinghubs.blogspot.com/2026/12/set-apart-marketing-client-hubs.html"
+      },
+      {
+        "label": "Set-Apart Marketing Client Hubs (Tumblr, Set-Apart Marketing blog)",
+        "url": "https://www.tumblr.com/set-apartmarketing/835644897456439296/set-apart-marketing-client-hubs"
+      },
+      {
+        "label": "Set-Apart Marketing Client Hubs (Tumblr, Set-Apart Marketing Hubs blog)",
+        "url": "https://www.tumblr.com/setapartmarketinghubs/835472499527581696/set-apart-marketing-client-hubs"
+      },
+      {
+        "label": "Set-Apart Marketing client hubs post on X (@SetApartMarketi)",
+        "url": "https://x.com/SetApartMarketi/status/2131124915122155725"
+      },
+      {
+        "label": "Set-Apart Marketing on Substack",
+        "url": "https://setapartmarketing.substack.com"
+      }
+    ]
   },
   "locations": [
     {
@@ -12,7 +38,10 @@
       "phone": "(706) 940-4120",
       "website": "https://mobilemechanicathensga.net/",
       "links": [
-        {"label": "Athens mobile mechanic guide (GitHub Pages hub)", "url": "https://setapartseo.github.io/mobile-auto-repair-pros-athens/"}
+        {
+          "label": "Athens mobile mechanic guide (GitHub Pages hub)",
+          "url": "https://setapartseo.github.io/mobile-auto-repair-pros-athens/"
+        }
       ]
     },
     {
@@ -23,7 +52,10 @@
       "phone": "(704) 842-9774",
       "website": "https://mobilemechaniccharlottenc.net/",
       "links": [
-        {"label": "Charlotte seasonal car maintenance guide (GitHub Pages hub)", "url": "https://setapartseo.github.io/mobile-auto-repair-pros-charlotte/"}
+        {
+          "label": "Charlotte seasonal car maintenance guide (GitHub Pages hub)",
+          "url": "https://setapartseo.github.io/mobile-auto-repair-pros-charlotte/"
+        }
       ]
     },
     {
@@ -34,12 +66,30 @@
       "phone": "(704) 741-4749",
       "website": "https://mrmobilemechanic.net/mobile-mechanic-charlotte-nc/",
       "links": [
-        {"label": "Charlotte mobile mechanic service guide and page directory (GitHub Pages hub)", "url": "https://setapartseo.github.io/mr-mobile-mechanic-charlotte/"},
-        {"label": "Charlotte mobile mechanic service site (S3)", "url": "https://charlotte-nc-mobile-mechanic-ai-local.s3.amazonaws.com/"},
-        {"label": "Mobile Mechanic Services in Charlotte, NC (Blogger post)", "url": "https://mrmobilemechaniccharlotte.blogspot.com/2026/12/mobile-mechanic-services-in-charlotte-nc.html"},
-        {"label": "Mr Mobile Mechanic of Charlotte – Services (Google Sites)", "url": "https://sites.google.com/view/mrmobilemechanicofcharlotteser"},
-        {"label": "Facebook post linking the Charlotte guide", "url": "https://www.facebook.com/61596151377018/posts/122118155727538379/"},
-        {"label": "X post linking the Charlotte guide (@SetApartMarketi)", "url": "https://x.com/SetApartMarketi/status/2130379067648069811"}
+        {
+          "label": "Charlotte mobile mechanic service guide and page directory (GitHub Pages hub)",
+          "url": "https://setapartseo.github.io/mr-mobile-mechanic-charlotte/"
+        },
+        {
+          "label": "Charlotte mobile mechanic service site (S3)",
+          "url": "https://charlotte-nc-mobile-mechanic-ai-local.s3.amazonaws.com/"
+        },
+        {
+          "label": "Mobile Mechanic Services in Charlotte, NC (Blogger post)",
+          "url": "https://mrmobilemechaniccharlotte.blogspot.com/2026/12/mobile-mechanic-services-in-charlotte-nc.html"
+        },
+        {
+          "label": "Mr Mobile Mechanic of Charlotte – Services (Google Sites)",
+          "url": "https://sites.google.com/view/mrmobilemechanicofcharlotteser"
+        },
+        {
+          "label": "Facebook post linking the Charlotte guide",
+          "url": "https://www.facebook.com/61596151377018/posts/122118155727538379/"
+        },
+        {
+          "label": "X post linking the Charlotte guide (@SetApartMarketi)",
+          "url": "https://x.com/SetApartMarketi/status/2130379067648069811"
+        }
       ]
     }
   ]

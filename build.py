@@ -26,6 +26,8 @@ for i, loc in enumerate(d["locations"], 1):
   </ul>
 </section>''')
 
+agency_links = "\n".join(f'    <li><a href="{e(l["url"])}">{e(l["label"])}</a></li>' for l in ag.get("links", []))
+
 page = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Set-Apart Marketing &ndash; Client Location Hubs</title>
@@ -43,6 +45,13 @@ footer{{margin-top:2.5rem;font-size:.95rem;border-top:1px solid #ccd;padding-top
 <h1>Set-Apart Marketing &ndash; Client Location Hubs</h1>
 <p><a href="{e(ag["website"])}">Set-Apart Marketing</a> is a marketing agency that helps mobile mechanics get more customer calls. We handle the marketing, the website and the phone system, so mechanics can spend more time on the work and less time chasing leads.</p>
 <p>This page is the agency directory of the link hubs built for our client locations. Each section lists one location with its business name, city, phone and website, followed by links to that location&rsquo;s hub pages and related posts.</p>
+<section id="agency-hubs" class="loc">
+  <h2>Set-Apart Marketing agency hub pages</h2>
+  <p>These agency-level pages list the link hubs for all of our client locations.</p>
+  <ul>
+{agency_links}
+  </ul>
+</section>
 <nav aria-label="Locations"><h2>Locations</h2>
 <ul>
 {chr(10).join(nav)}
