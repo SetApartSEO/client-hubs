@@ -31,7 +31,7 @@ agency_links = "\n".join(f'    <li><a href="{e(l["url"])}">{e(l["label"])}</a></
 page = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Set-Apart Marketing &ndash; Client Location Hubs</title>
-<meta name="description" content="Set-Apart Marketing client location hubs: a directory of the link hubs and indexing pages built for each client location, including mobile mechanic businesses in Athens, GA and Charlotte, NC.">
+<meta name="description" content="Set-Apart Marketing client location hubs: a directory of the link hubs and indexing pages built for each client location, including mobile mechanic businesses in Athens, GA, Charlotte, NC and Mobile, AL.">
 <link rel="canonical" href="{SITE}">
 <style>
 body{{font:1.05rem/1.7 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#142b3d}}

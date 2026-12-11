@@ -99,6 +99,32 @@
           "url": "https://x.com/SetApartMarketi/status/2130379067648069811"
         }
       ]
+    },
+    {
+      "id": "mobile-al-mr-mobile-mechanic",
+      "heading": "Mobile, AL",
+      "business": "Mr Mobile Mechanic of Mobile AL",
+      "city": "Mobile, AL",
+      "phone": "(251) 293-7837",
+      "website": "https://mrmobilemechanic.net/mobile-mechanic-mobile-al/",
+      "links": [
+        {
+          "label": "Mobile AL mobile mechanic service guide and page directory (GitHub Pages hub)",
+          "url": "https://setapartseo.github.io/mr-mobile-mechanic-mobile-al/"
+        },
+        {
+          "label": "Mobile Mechanic Mobile AL - Local Guide Hub (Google Doc)",
+          "url": "https://docs.google.com/document/d/1psBrgPXT_6nsG6zmVkoiS4bd8EnAvg-NdYzPXo_FD-4/edit"
+        },
+        {
+          "label": "Mobile AL mobile mechanic listicle (S3)",
+          "url": "https://s3.amazonaws.com/mobile-al-mobile-mechanic-listicle/index.html"
+        },
+        {
+          "label": "Mobile mechanic Mobile AL (Google Site)",
+          "url": "https://sites.google.com/view/mobile-mechanic-mobile-al"
+        }
+      ]
     }
   ]
 }
